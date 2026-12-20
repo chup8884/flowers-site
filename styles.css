@@ -95,16 +95,3 @@ section h2 { margin-bottom: 24px; }
 
 .footer { padding: 24px 0; color: var(--text-muted); text-align: center; }
 
-/* --- адаптив --- */
-@media (max-width: 768px) {
-    .features__grid { grid-template-columns: 1fr; }
-    .nav {
-        display: none;
-        flex-direction: column; align-items: flex-start; gap: 12px;
-        position: absolute; top: 60px; left: 0; right: 0;
-        background: var(--surface); padding: 16px; z-index: 10;
-    }
-    .nav--open { display: flex; }
-    .burger { display: block; }
-    .hero h1 { font-size: 28px; }
-}
