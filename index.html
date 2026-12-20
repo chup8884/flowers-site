@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цветы+ — свежие букеты с доставкой</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="#">Цветы<span class="accent">+</span></a>
+            <nav class="nav" id="nav">
+                <a href="#features">Возможности</a>
+                <a href="#how">Как это работает</a>
+                <a href="#faq">Вопросы</a>
+                <a class="btn" href="#request">Оставить заявку</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Свежие букеты с доставкой за 2 часа</h1>
+                <p class="hero__text">Цветы+ собирает букеты из утренних поставок —
+                к поздравлению, свиданию или просто без повода.</p>
+                <a class="btn btn--big" href="#request">Заказать букет</a>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2>Возможности</h2>
+                <div class="features__grid">
+                    <article class="card">
+                        <h3>Каталог и сборка букетов</h3>
+                        <p>Выбирайте готовые композиции или собирайте свою из сезонных цветов.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Доставка за 2 часа</h3>
+                        <p>Курьер привезёт букет свежим — цветы срезают утром того же дня.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Подписка на цветы</h3>
+                        <p>Раз в неделю новый букет — со скидкой 15% от разового заказа.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="how">
+            <div class="container">
+                <h2>Как это работает</h2>
+                <ol class="how__list">
+                    <li>Выберите букет или опишите повод — флорист подберёт состав.</li>
+                    <li>Оформите заявку — флорист собирает её в день заказа.</li>
+                    <li>Курьер доставит букет по адресу и пришлёт фото перед вручением.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2>Частые вопросы</h2>
+                <div class="faq__item">
+                    <button class="faq__question">Сколько стоят букеты?</button>
+                    <div class="faq__answer"><p>От 990 рублей за сезонную композицию.</p></div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">Можно ли заказать анонимно?</button>
+                    <div class="faq__answer"><p>Да, имя отправителя можно не указывать на открытке.</p></div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">Что если цветы привезут не свежими?</button>
+                    <div class="faq__answer"><p>Заменим букет или вернём деньги в день доставки.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="request" id="request">
+            <div class="container">
+                <h2>Оставить заявку</h2>
+                <form id="request-form" class="request__form">
+                    <label>Ваше имя
+                        <input type="text" name="name" placeholder="София Морозова"
+                    </label>
+                    <label>E-mail
+                        <input type="email" name="email" placeholder="sofa@mail.ru">
+                    </label>
+                    <label>Повод и пожелания к букету
+                        <input type="text" name="occasion" placeholder="Например: день рождения, розы и пионы">
+                    </label>
+                    <button type="submit" class="btn btn--big">Отправить</button>
+                    <p class="request__hint" id="form-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Цветы+. Лендинг учебного проекта.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
