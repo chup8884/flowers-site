@@ -64,3 +64,24 @@ form.addEventListener('submit', (event) => {
     message.style.color = '#ca4ade';
     form.reset();
 });
+// ---------- переключатель темы ----------
+const themeToggle = document.getElementById('theme-toggle');
+const body = document.body;
+
+// Проверяем, какая тема сохранена с прошлого раза
+if (localStorage.getItem('theme') === 'light') {
+    body.classList.add('light-theme');
+    themeToggle.textContent = '☀️';
+}
+
+themeToggle.addEventListener('click', () => {
+    body.classList.toggle('light-theme');
+
+    if (body.classList.contains('light-theme')) {
+        localStorage.setItem('theme', 'light');
+        themeToggle.textContent = '☀️';
+    } else {
+        localStorage.setItem('theme', 'dark');
+        themeToggle.textContent = '🌙';
+    }
+});

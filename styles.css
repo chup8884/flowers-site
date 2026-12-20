@@ -1,3 +1,14 @@
+/* Светлая тема (новые цвета) */
+body.light-theme {
+    --bg: #f8fafc;          /* Очень светлый серый/белый */
+    --text: #1e293b;        /* Тёмно-серый текст */
+    --card-bg: #ffffff;     /* Белый фон карточек */
+    --accent: #d63384;      /* Чуть приглушённый розовый */
+    --border: #e2e8f0;      /* Светло-серая рамка */
+    --surface: #ffffff;
+    --accent-2: #16a34a;
+    --text-muted: #64748b;
+}
 :root {
     --bg: #0f172a;
     --surface: #1e293b;
@@ -5,15 +16,9 @@
     --accent-2: #4ade80;
     --text: #e2e8f0;
     --text-muted: #94a3b8;
-}
-
-body.light {
-    --bg: #faf5ff;
-    --surface: #ffffff;
-    --accent: #db2777;
-    --accent-2: #16a34a;
-    --text: #1e1b4b;
-    --text-muted: #64748b;
+    /* добавленные */
+    --card-bg: #1e293b;
+    --border: #334155;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
